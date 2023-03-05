@@ -1,7 +1,7 @@
 # Структурное устройство базы данных
 
-### Информация о приюте `shelter_params`
-* `branch` - _Филиал_ **INT PRIMARY KEY**
+### Информация о приюте `branch_params`
+* `id` - _Филиал_ **INT PRIMARY KEY**
 * `name` - _Название_ **VARCHAR**
 * `country` - _Страна_ **VARCHAR**
 * `city` - _Город_ **VARCHAR**
