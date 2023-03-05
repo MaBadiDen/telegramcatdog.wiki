@@ -1,8 +1,8 @@
 # Структурное устройство базы данных
 
 ### Информация о приюте `branch_params`
-* `id` - _Филиал_ **INT PRIMARY KEY**
-* `name` - _Название_ **VARCHAR**
+* `id` - _Серийный номер_ **INT PRIMARY KEY**
+* `name` - _Название филиала_ **VARCHAR**
 * `country` - _Страна_ **VARCHAR**
 * `city` - _Город_ **VARCHAR**
 * `zip` - _Индекс_ **VARCHAR**
