@@ -93,3 +93,7 @@
 * `volunteer_id` - _id ответственного волонтёра_ **INT**
 * `on_probation` - _Находится ли на испытательном сроке?_ **BOOL**
 * `active` - _Информация об активности_ **BOOL**
+
+# Схема БД
+
+Ссылка на [схему БД](https://miro.com/app/board/uXjVPhZI4Bg=/?share_link_id=171528998285)
