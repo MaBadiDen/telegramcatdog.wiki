@@ -31,7 +31,7 @@
 
 ### Список пород животных `breeds`
 * `id` - _Серийный номер_ **SERIAL PRIMARY KEY**
-* `pet_type_id` - _Вид животного по таблице_ `pet_types` **INT**
+* `pet_type` - _Вид питомца из enum_ `PetType` **INT**
 * `name` - _Название породы_ **VARCHAR**
 
 ***
