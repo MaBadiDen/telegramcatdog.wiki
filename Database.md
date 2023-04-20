@@ -65,7 +65,8 @@
 
 ### Таблица для хранение информации о потенциальных пользователях `guests`
 * `id` - _Серийный номер_ **BIGSERIAL PRIMARY KEY**
-* `telegram_id` - _Телеграм_ **VARCHAR**
+* `chat_id` - _Chat_id гостя в телеграм_ **BIGINT**
+* `username` - _username гостя в телеграм_ **VARCHAR**
 * `last_visit` - _Время последнего визита_ **TIMESTAMP**
 * `last_menu` - _Последнее использованное меню_ **INT**
 
@@ -80,11 +81,12 @@
 * `phone1` - _Основной номер телефона_ **VARCHAR**
 * `phone2` - _Резервный номер телефона_ **VARCHAR**
 * `email` - _Адрес почты_ **VARCHAR**
-* `telegram` - _Телеграм_ **VARCHAR**
-* `register_date` - _Дата регистрации_ **TIMESTAMP**
+* `chat_id` - _Chat_id усыновителя в телеграм_ **BIGINT**
+* `username` - _username усыновителя в телеграм_ **VARCHAR**
 * `volunteer_id` - _id ответственного волонтёра_ **INT**
-* `on_probation` - _Находится ли на испытательном сроке?_ **BOOL**
-* `active` - _Информация об активности_ **BOOL**
+* `status` - _Статус усыновителя из enum_ `AdopterStatus`_ **INT**
+* `update_status` - _Статус при отсылке отчета из enum_ `UpdateStatus`_ **INT**
+* `prob_extend` - _Испытательный срок в днях_ **INT**
 
 # Схема БД
 
