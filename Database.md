@@ -45,7 +45,8 @@
 ### Таблица с информацией о волонтёрах `volunteers`
 * `id` - _Серийный номер_ **SERIAL PRIMARY KEY**
 * `name` - _Имя волонтёра_ **VARCHAR**
-* `telegram` - _Телеграм волонтёра(id)_ **VARCHAR**
+* `chat_id` - _Chat_id волонтёра в телеграм_ **BIGINT**
+* `username` - _username волонтёра в телеграм_ **VARCHAR**
 * `picture` - _Фотография/аватарка волонтёра_ **BYTEA**
 
 ***
