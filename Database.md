@@ -20,11 +20,12 @@
 ### Информация о животных `pets`
 * `id` - _Серийный номер_ **BIGSERIAL PRIMARY KEY**
 * `nick_name` - _Кличка_ **VARCHAR**
-* `pet_type_id` - _Вид животного по таблице_ `pet_types` **INT**
-* `age` - _Возраст_ **INT**
-* `breed_id` - _Порода животного по таблице_ `breeds` **INT**
-* `color_id` - _Цвет животного по таблице_ `colors` **INT**
+* `pet_type` - _Вид питомца из enum_ `PetType` **INT**
+* `breed_id` - _Порода из таблицы_ `breeds` **INT**
+* `color` - _Цвет из enum_ `Color` **INT**
+* `sex` - _Пол из enum_ `Sex` **INT**
 * `picture` - _Фотография животного_ **BYTEA**
+* `adopter_id` - _Усыновитель питомца из таблицы_ `adopters` **BIGINT**
 
 ***
 
