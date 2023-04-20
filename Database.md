@@ -36,21 +36,8 @@
 
 ***
 
-### Список возможных видов животных `pet_types`
-* `id` - _Серийный номер_ **SERIAL PRIMARY KEY**
-* `name` - _Название вида_ **VARCHAR**
-
-***
-
-### Список возможных цветов животных
-* `id` - _Серийный номер_ **SERIAL PRIMARY KEY**
-* `name` - _Название цвета_ **VARCHAR**
-
-***
-
 ### Таблица с информацией о документах для взятия животного `adoption_docs`
-* `id` - _Серийный номер_ **SERIAL PRIMARY KEY**
-* `short_desc` - _Краткое описание_ **VARCHAR**
+* `id` - _Серийный номер из enum_ `DocType` **INT PRIMARY KEY**
 * `description` - _Полное описание_ **VARCHAR**
 
 ***
