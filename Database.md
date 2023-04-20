@@ -52,7 +52,8 @@
 ***
 
 ### Таблица для хранения отчётов о животных `adoption_reports`
-* `adopter_id` - _Серийный номер_ **BIGSERIAL PRIMARY KEY**
+* `id` - _Серийный номер_ **BIGSERIAL PRIMARY KEY**
+* `adopter_id` - _Усыновитель питомца из таблицы_ `adopters` **BIGINT**
 * `report_date` - _Дата отчёта_ **TIMESTAMP**
 * `pet_id` - _Серийный номер животного_ **INT**
 * `picture` - _Фотография животного_ **BYTEA**
